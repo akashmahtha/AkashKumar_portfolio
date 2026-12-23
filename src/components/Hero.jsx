@@ -1,3 +1,4 @@
+
 import { Container, Row, Col, Button } from "react-bootstrap";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
@@ -8,6 +9,8 @@ const Hero = () => {
             <Container fluid className="px-lg-5 px-4">
 
                 <Row className="align-items-center justify-content-between min-vh-100">
+
+                    {/* Left Side - Introduction */}
 
                     <Col lg={6}>
 
@@ -24,36 +27,53 @@ const Hero = () => {
                         </h2>
 
                         <p className="hero-description">
-
                             Passionate Full Stack Developer specializing in
                             React, Node.js, Express, MongoDB and Django.
                             I enjoy building scalable web applications,
                             clean user interfaces and efficient backend APIs.
-
                         </p>
+
+                        {/* Hero Buttons */}
 
                         <div className="hero-buttons">
 
-                            <Button className="btn-primary-custom">
+                            <Button
+                                className="btn-primary-custom"
+                                href="#projects"
+                            >
                                 View Projects
                             </Button>
 
                             <Button
                                 variant="outline-light"
                                 className="btn-outline-custom"
+                                href="/Akash_Kumar_Resume.pdf"
+                                download="Akash_Kumar_Resume.pdf"
                             >
                                 Download Resume
                             </Button>
 
                         </div>
 
+                        {/* Social Links */}
+
                         <div className="social-icons">
 
-                            <a href="https://github.com/akashmahtha">
+                            <a
+                                href="https://github.com/akashmahtha"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub"
+                            >
                                 <FaGithub />
                             </a>
 
-                            <a href="#">
+                            <a
+                                href="https://linkedin.com/in/your-profile"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn"
+                            >
                                 <FaLinkedin />
                             </a>
 
@@ -61,19 +81,9 @@ const Hero = () => {
 
                     </Col>
 
-                    <Col lg={6} className="text-center">
+                    {/* Right Side - Profile Image */}
 
-                        <div className="image-wrapper">
-
-                            <img
-                                src="/profile.png"
-                                alt="Akash Kumar"
-                                className="hero-image"
-                            />
-
-                        </div>
-
-                    </Col>
+                   
 
                 </Row>
 

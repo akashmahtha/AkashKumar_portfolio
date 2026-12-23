@@ -8,6 +8,7 @@ import Education from "./components/Education";
 // import Github from "./components/Github";
 import Contact from "./components/Contact";
 // import Footer from "./components/Footer";
+import FreelanceProjects from "./components/FreelanceProjects";
 
 function App() {
   return (
@@ -18,6 +19,8 @@ function App() {
       <Skills />
       <Experience />
       <Projects />
+      <FreelanceProjects />
+
       <Education />
       {/* <Github /> */}
       <Contact />

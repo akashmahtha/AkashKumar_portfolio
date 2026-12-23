@@ -1,3 +1,4 @@
+
 import { Container, Row, Col, Form, Button } from "react-bootstrap";
 import {
     FaEnvelope,
@@ -20,10 +21,7 @@ const Contact = () => {
 
                 <Row className="g-5">
 
-                    {/* Left Side */}
-
                     <Col lg={5}>
-
                         <div className="contact-info">
 
                             <h3>Get In Touch</h3>
@@ -36,17 +34,21 @@ const Contact = () => {
 
                             <div className="info-item">
                                 <FaEnvelope />
-                                <span>youremail@gmail.com</span>
+                                <a href="mailto:mahthaakash@gmail.com">
+                                    mahthaakash@gmail.com
+                                </a>
                             </div>
 
                             <div className="info-item">
                                 <FaPhoneAlt />
-                                <span>+91 XXXXXXXXXX</span>
+                                <a href="tel:+918797627574">
+                                    +91 8797627574
+                                </a>
                             </div>
 
                             <div className="info-item">
                                 <FaMapMarkerAlt />
-                                <span>Pune, Maharashtra, India</span>
+                                <span>Kolkata, West Bengal, India</span>
                             </div>
 
                             <div className="contact-social">
@@ -70,53 +72,55 @@ const Contact = () => {
                             </div>
 
                         </div>
-
                     </Col>
-
-                    {/* Right Side */}
 
                     <Col lg={7}>
 
-                        <Form className="contact-form">
+                        <Form
+                            className="contact-form"
+                            action="mailto:mahthaakash@gmail.com"
+                            method="POST"
+                            encType="text/plain"
+                        >
 
                             <Form.Group className="mb-4">
-
                                 <Form.Control
                                     type="text"
+                                    name="Name"
                                     placeholder="Your Name"
+                                    required
                                 />
-
                             </Form.Group>
 
                             <Form.Group className="mb-4">
-
                                 <Form.Control
                                     type="email"
+                                    name="Email"
                                     placeholder="Your Email"
+                                    required
                                 />
-
                             </Form.Group>
 
                             <Form.Group className="mb-4">
-
                                 <Form.Control
                                     type="text"
+                                    name="Subject"
                                     placeholder="Subject"
+                                    required
                                 />
-
                             </Form.Group>
 
                             <Form.Group className="mb-4">
-
                                 <Form.Control
                                     as="textarea"
                                     rows={6}
+                                    name="Message"
                                     placeholder="Your Message"
+                                    required
                                 />
-
                             </Form.Group>
 
-                            <Button className="send-btn">
+                            <Button type="submit" className="send-btn">
                                 Send Message
                             </Button>
 

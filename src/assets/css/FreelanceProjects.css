@@ -1,0 +1,110 @@
+
+/* ================================
+   Freelance Projects Section
+================================ */
+
+.freelance-section {
+  padding: 90px 0;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+/* Section Heading */
+.freelance-section .section-title h2 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.freelance-section .section-title p {
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+/* Project Cards */
+.freelance-card {
+  height: 100%;
+  background: #1e293b !important;
+  border: 1px solid #334155 !important;
+  border-radius: 14px !important;
+  color: #ffffff !important;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.freelance-card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8 !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Body */
+.freelance-card .card-body {
+  padding: 28px;
+  background: #1e293b;
+}
+
+/* Category */
+.freelance-category {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  background: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Project Title */
+.freelance-card .card-title {
+  color: #ffffff !important;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Project Description */
+.freelance-card .card-text {
+  color: #cbd5e1 !important;
+  font-size: 14px;
+  line-height: 1.8;
+  min-height: 75px;
+}
+
+/* Website Button */
+.freelance-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px !important;
+  background: transparent !important;
+  border: 1px solid #38bdf8 !important;
+  border-radius: 6px !important;
+  color: #38bdf8 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+}
+
+.freelance-btn:hover {
+  background: #38bdf8 !important;
+  color: #0f172a !important;
+  border-color: #38bdf8 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .freelance-section {
+    padding: 60px 0;
+  }
+
+  .freelance-section .section-title h2 {
+    font-size: 28px;
+  }
+
+  .freelance-card .card-body {
+    padding: 22px;
+  }
+}

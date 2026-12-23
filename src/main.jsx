@@ -15,6 +15,7 @@ import "./assets/css/projects.css";
 import "./assets/css/contact.css";
 import "./assets/css/education.css";
 // import "./assets/css/footer.css";
+import "./assets/css/FreelanceProjects.css";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
